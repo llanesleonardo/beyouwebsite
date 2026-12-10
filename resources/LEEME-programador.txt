@@ -1,0 +1,40 @@
+BE YOU AGENCY · PÁGINA DE LINKS
+================================
+
+QUÉ ES
+Una página estática de un solo archivo: index.html.
+Todo va incluido dentro (logo en SVG, tipografía Orvella, estilos y animaciones).
+No necesita base de datos, servidor especial ni instalar nada.
+
+LO ÚNICO EXTERNO
+La tipografía Outfit se carga desde Google Fonts:
+https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;900
+
+CÓMO PUBLICARLA
+1. Subir index.html a cualquier hosting estático o al hosting actual del dominio.
+2. Ubicación sugerida (a elegir):
+   - Subdominio: links.beyouagency.mx  (apuntar un registro CNAME o A a ese hosting)
+   - O carpeta:  beyouagency.mx/links/index.html
+3. Activar HTTPS (SSL), por ejemplo con Let's Encrypt o el que dé el hosting.
+4. Opciones gratuitas si no hay hosting: Netlify, Vercel, Cloudflare Pages o GitHub Pages
+   (subir el archivo y conectar el dominio desde su panel).
+
+LINKS QUE TIENE
+- Página web:              https://beyouagency.mx
+- Portafolio fotografía:   https://beyouagency.pixieset.com/portafolio/
+- Facebook:                https://www.facebook.com/Beyouagency.hmo
+- Instagram:               https://www.instagram.com/beyouagency.hmo
+
+CÓMO CAMBIAR UN LINK
+En index.html, casi al final, dentro de <script>, están las listas FEAT (recuadros grandes)
+y LINKS (botones de redes). Cada elemento tiene  u:'https://...'  con la dirección.
+Si u se deja vacío (u:''), el recuadro aparece como «Próximamente».
+
+ARCHIVOS DE TRABAJO (opcional)
+- plantilla.html: la misma página, pero con marcadores %%LOGO%% y %%ORVELLA%%.
+- build.py: script de Python que toma plantilla.html, incrusta el logo y la tipografía
+  y genera index.html. Usa rutas locales de la computadora de Be You Agency, así que
+  para el programador basta con editar index.html directamente.
+
+RECOMENDADO
+- Poner el link (por ejemplo links.beyouagency.mx) en la bio de Instagram y TikTok.
