@@ -8,9 +8,35 @@ const outfit = Outfit({
   variable: "--font-outfit",
 });
 
+const siteUrl = "https://brave-water-0fae29710.4.azurestaticapps.net";
+const previewImage = {
+  url: "/og-image.jpg",
+  width: 790,
+  height: 646,
+  alt: "Be You Agency. Creamos para reflejar quién eres",
+  type: "image/jpeg",
+};
+
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: "Be You Agency",
-  description: "Be You Agency. Creamos para reflejar quién eres.",
+  description: "Creamos para reflejar quién eres",
+  applicationName: "Be You Agency",
+  openGraph: {
+    type: "website",
+    locale: "es_MX",
+    url: siteUrl,
+    siteName: "Be You Agency",
+    title: "Be You Agency",
+    description: "Creamos para reflejar quién eres",
+    images: [previewImage],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Be You Agency",
+    description: "Creamos para reflejar quién eres",
+    images: [previewImage.url],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
